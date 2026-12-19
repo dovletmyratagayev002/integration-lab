@@ -1,0 +1,102 @@
+[
+  {
+    "spareCode": "SPARE-21",
+    "spareName": "Spare Part 21",
+    "spareDescription": "Description for spare part 21",
+    "spareType": "BRAKE",
+    "spareStatus": "AVAILABLE",
+    "price": "9",
+    "quantity": 5,
+    "updatedAt": "2026-09-26T03:52:54.623720346"
+  },
+  {
+    "spareCode": "SPARE-22",
+    "spareName": "Spare Part 22",
+    "spareDescription": "Description for spare part 22",
+    "spareType": "BATTERY",
+    "spareStatus": "DAMAGED",
+    "price": "17",
+    "quantity": 22,
+    "updatedAt": "2026-09-26T03:52:54.623763487"
+  },
+  {
+    "spareCode": "SPARE-23",
+    "spareName": "Spare Part 23",
+    "spareDescription": "Description for spare part 23",
+    "spareType": "GEARBOX",
+    "spareStatus": "OUT_OF_STOCK",
+    "price": "27",
+    "quantity": 39,
+    "updatedAt": "2026-09-26T03:52:54.623791980"
+  },
+  {
+    "spareCode": "SPARE-24",
+    "spareName": "Spare Part 24",
+    "spareDescription": "Description for spare part 24",
+    "spareType": "TIRE",
+    "spareStatus": "DAMAGED",
+    "price": "31",
+    "quantity": 1,
+    "updatedAt": "2026-09-26T03:52:54.623822034"
+  },
+  {
+    "spareCode": "SPARE-25",
+    "spareName": "Spare Part 25",
+    "spareDescription": "Description for spare part 25",
+    "spareType": "BATTERY",
+    "spareStatus": "AVAILABLE",
+    "price": "47",
+    "quantity": 39,
+    "updatedAt": "2026-09-26T03:52:54.623858169"
+  },
+  {
+    "spareCode": "SPARE-26",
+    "spareName": "Spare Part 26",
+    "spareDescription": "Description for spare part 26",
+    "spareType": "RADIATOR",
+    "spareStatus": "IN_TRANSIT",
+    "price": "47",
+    "quantity": 12,
+    "updatedAt": "2026-09-26T03:52:54.623905133"
+  },
+  {
+    "spareCode": "SPARE-27",
+    "spareName": "Spare Part 27",
+    "spareDescription": "Description for spare part 27",
+    "spareType": "RADIATOR",
+    "spareStatus": "OUT_OF_STOCK",
+    "price": "29",
+    "quantity": 39,
+    "updatedAt": "2026-09-26T03:52:54.623933330"
+  },
+  {
+    "spareCode": "SPARE-28",
+    "spareName": "Spare Part 28",
+    "spareDescription": "Description for spare part 28",
+    "spareType": "ENGINE",
+    "spareStatus": "OUT_OF_STOCK",
+    "price": "1",
+    "quantity": 38,
+    "updatedAt": "2026-09-26T03:52:54.623959749"
+  },
+  {
+    "spareCode": "SPARE-29",
+    "spareName": "Spare Part 29",
+    "spareDescription": "Description for spare part 29",
+    "spareType": "BRAKE",
+    "spareStatus": "DAMAGED",
+    "price": "6",
+    "quantity": 40,
+    "updatedAt": "2026-09-26T03:52:54.623986103"
+  },
+  {
+    "spareCode": "SPARE-30",
+    "spareName": "Spare Part 30",
+    "spareDescription": "Description for spare part 30",
+    "spareType": "RADIATOR",
+    "spareStatus": "AVAILABLE",
+    "price": "16",
+    "quantity": 40,
+    "updatedAt": "2026-09-26T03:52:54.624030774"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "spareCode": "SPARE-1",
+    "spareName": "Spare Part 1",
+    "spareDescription": "Description for spare part 1",
+    "spareType": "CLUTCH",
+    "spareStatus": "RESERVED",
+    "price": "30",
+    "quantity": 34,
+    "updatedAt": "2026-09-26T03:52:54.622225039"
+  },
+  {
+    "spareCode": "SPARE-2",
+    "spareName": "Spare Part 2",
+    "spareDescription": "Description for spare part 2",
+    "spareType": "RADIATOR",
+    "spareStatus": "RESERVED",
+    "price": "24",
+    "quantity": 30,
+    "updatedAt": "2026-09-26T03:52:54.622882449"
+  },
+  {
+    "spareCode": "SPARE-3",
+    "spareName": "Spare Part 3",
+    "spareDescription": "Description for spare part 3",
+    "spareType": "GEARBOX",
+    "spareStatus": "DAMAGED",
+    "price": "33",
+    "quantity": 29,
+    "updatedAt": "2026-09-26T03:52:54.622921244"
+  },
+  {
+    "spareCode": "SPARE-4",
+    "spareName": "Spare Part 4",
+    "spareDescription": "Description for spare part 4",
+    "spareType": "TIRE",
+    "spareStatus": "IN_TRANSIT",
+    "price": "3",
+    "quantity": 36,
+    "updatedAt": "2026-09-26T03:52:54.622975735"
+  },
+  {
+    "spareCode": "SPARE-5",
+    "spareName": "Spare Part 5",
+    "spareDescription": "Description for spare part 5",
+    "spareType": "GEARBOX",
+    "spareStatus": "OUT_OF_STOCK",
+    "price": "22",
+    "quantity": 6,
+    "updatedAt": "2026-09-26T03:52:54.623009390"
+  },
+  {
+    "spareCode": "SPARE-6",
+    "spareName": "Spare Part 6",
+    "spareDescription": "Description for spare part 6",
+    "spareType": "GEARBOX",
+    "spareStatus": "OUT_OF_STOCK",
+    "price": "32",
+    "quantity": 37,
+    "updatedAt": "2026-09-26T03:52:54.623040093"
+  },
+  {
+    "spareCode": "SPARE-7",
+    "spareName": "Spare Part 7",
+    "spareDescription": "Description for spare part 7",
+    "spareType": "BRAKE",
+    "spareStatus": "IN_TRANSIT",
+    "price": "4",
+    "quantity": 22,
+    "updatedAt": "2026-09-26T03:52:54.623088916"
+  },
+  {
+    "spareCode": "SPARE-8",
+    "spareName": "Spare Part 8",
+    "spareDescription": "Description for spare part 8",
+    "spareType": "BRAKE",
+    "spareStatus": "IN_TRANSIT",
+    "price": "43",
+    "quantity": 4,
+    "updatedAt": "2026-09-26T03:52:54.623195201"
+  },
+  {
+    "spareCode": "SPARE-9",
+    "spareName": "Spare Part 9",
+    "spareDescription": "Description for spare part 9",
+    "spareType": "BRAKE",
+    "spareStatus": "IN_TRANSIT",
+    "price": "48",
+    "quantity": 21,
+    "updatedAt": "2026-09-26T03:52:54.623237359"
+  },
+  {
+    "spareCode": "SPARE-10",
+    "spareName": "Spare Part 10",
+    "spareDescription": "Description for spare part 10",
+    "spareType": "GEARBOX",
+    "spareStatus": "IN_TRANSIT",
+    "price": "22",
+    "quantity": 23,
+    "updatedAt": "2026-09-26T03:52:54.623274844"
+  }
+]

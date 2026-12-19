@@ -1,0 +1,102 @@
+[
+  {
+    "spareCode": "SPARE-41",
+    "spareName": "Spare Part 41",
+    "spareDescription": "Description for spare part 41",
+    "spareType": "BRAKE",
+    "spareStatus": "DAMAGED",
+    "price": "28",
+    "quantity": 40,
+    "updatedAt": "2026-09-26T03:52:54.624498756"
+  },
+  {
+    "spareCode": "SPARE-42",
+    "spareName": "Spare Part 42",
+    "spareDescription": "Description for spare part 42",
+    "spareType": "BRAKE",
+    "spareStatus": "IN_TRANSIT",
+    "price": "49",
+    "quantity": 34,
+    "updatedAt": "2026-09-26T03:52:54.624541782"
+  },
+  {
+    "spareCode": "SPARE-43",
+    "spareName": "Spare Part 43",
+    "spareDescription": "Description for spare part 43",
+    "spareType": "BRAKE",
+    "spareStatus": "IN_TRANSIT",
+    "price": "48",
+    "quantity": 35,
+    "updatedAt": "2026-09-26T03:52:54.624578388"
+  },
+  {
+    "spareCode": "SPARE-44",
+    "spareName": "Spare Part 44",
+    "spareDescription": "Description for spare part 44",
+    "spareType": "BATTERY",
+    "spareStatus": "AVAILABLE",
+    "price": "6",
+    "quantity": 49,
+    "updatedAt": "2026-09-26T03:52:54.624622321"
+  },
+  {
+    "spareCode": "SPARE-45",
+    "spareName": "Spare Part 45",
+    "spareDescription": "Description for spare part 45",
+    "spareType": "ENGINE",
+    "spareStatus": "IN_TRANSIT",
+    "price": "47",
+    "quantity": 32,
+    "updatedAt": "2026-09-26T03:52:54.624646320"
+  },
+  {
+    "spareCode": "SPARE-46",
+    "spareName": "Spare Part 46",
+    "spareDescription": "Description for spare part 46",
+    "spareType": "TIRE",
+    "spareStatus": "IN_TRANSIT",
+    "price": "8",
+    "quantity": 13,
+    "updatedAt": "2026-09-26T03:52:54.624666091"
+  },
+  {
+    "spareCode": "SPARE-47",
+    "spareName": "Spare Part 47",
+    "spareDescription": "Description for spare part 47",
+    "spareType": "ENGINE",
+    "spareStatus": "OUT_OF_STOCK",
+    "price": "33",
+    "quantity": 25,
+    "updatedAt": "2026-09-26T03:52:54.624684936"
+  },
+  {
+    "spareCode": "SPARE-48",
+    "spareName": "Spare Part 48",
+    "spareDescription": "Description for spare part 48",
+    "spareType": "TIRE",
+    "spareStatus": "DAMAGED",
+    "price": "22",
+    "quantity": 42,
+    "updatedAt": "2026-09-26T03:52:54.624723542"
+  },
+  {
+    "spareCode": "SPARE-49",
+    "spareName": "Spare Part 49",
+    "spareDescription": "Description for spare part 49",
+    "spareType": "CLUTCH",
+    "spareStatus": "RESERVED",
+    "price": "31",
+    "quantity": 14,
+    "updatedAt": "2026-09-26T03:52:54.624757703"
+  },
+  {
+    "spareCode": "SPARE-50",
+    "spareName": "Spare Part 50",
+    "spareDescription": "Description for spare part 50",
+    "spareType": "GEARBOX",
+    "spareStatus": "AVAILABLE",
+    "price": "35",
+    "quantity": 18,
+    "updatedAt": "2026-09-26T03:52:54.624800936"
+  }
+]
